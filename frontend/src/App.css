@@ -1,0 +1,87 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: hex;
+  color: black;
+}
+
+.container{
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1, h2{
+  text-align: center;
+  color: rgb(73, 53, 5);
+}
+
+.card{
+  background: white;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgb(63, 5, 73);
+}
+
+form{
+  display: grid;
+  gap: 15px;
+}
+
+input{
+  padding: 13px;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button{
+  background: rgb(73, 53, 5);
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button :hover{
+  opacity: 0.85;
+}
+
+.edit{
+  background: rgb(63, 5, 73);
+}
+
+.delete{
+  background: rgb(83, 4, 4);
+}
+
+.error-para{
+  color: red;
+}
+
+.table-wrapper{
+  overflow-x: auto;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td{
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid blueviolet;
+}
+
+th{
+  color: rgb(73, 53, 5);
+  font-weight: bold;
+}
